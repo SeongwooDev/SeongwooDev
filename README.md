@@ -66,13 +66,14 @@
 - 실제 문제를 해결하는 소프트웨어 구현
 - 컴퓨터공학 기초 및 개발 역량 강화
 
-## 📈 GitHub Activity
-
-실제 기여 내역은 GitHub 프로필의 기본 Contributions 그래프에서 확인할 수 있습니다.
-
-<!-- 최종 GitHub username 확정 후 통계 카드 또는 contribution snake를 추가할 수 있습니다. -->
+## 🐍 Contribution Snake
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SeongwooDev/SeongwooDev/output/github-snake-dark.svg">
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/SeongwooDev/SeongwooDev/output/github-snake.svg">
+  </picture>
+</div>
 
 **Keep learning. Keep building.**
 

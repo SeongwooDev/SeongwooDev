@@ -44,20 +44,19 @@
 
 ## 🚀 Selected Projects
 
-### 01 · Multimodal Sensor Data Research
-> EMG · PPG · IMU · PyTorch
+### 🫀 [VT Alarm ReviewDesk](https://github.com/sonhyeonbin03/Son_3-2)
+> Python · PyTorch · Streamlit · SQLite
 
-- 멀티모달 생체 및 움직임 신호를 활용한 운동 피로 상태 연구
-- 센서 결손 및 신호 손상을 고려한 강건성 실험
-- 모달리티별 중요도와 기여도 분석
+중환자실 심실빈맥(VT) 경보 사후 검토 시스템
 
-### 02 · AI Travel Planner
-> Next.js · TypeScript · Gemini API
+- ECG·PPG 생체신호 분석
+- CNN 기반 경보 검토
+- 입력 채널별 모델 반응 비교
+- 검토 결과 및 판단 근거 기록
 
-- 자연어 조건 기반 여행 일정 생성 MVP
-- 일정 타임라인 및 지도 연동
-- 한국어·일본어 지원
+[🔗 GitHub Repository](https://github.com/sonhyeonbin03/Son_3-2)
 
+**건양대학교 의료IT공학과 | Team Project**
 
 <!-- 공개 가능한 대표 프로젝트 저장소의 링크가 확정되면 여기에 추가하세요. -->
 
